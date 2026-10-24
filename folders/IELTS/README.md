@@ -1,3 +1,5 @@
+(Ưu tiên học từ vựng và ngữ pháp đầy đủ trước, sau đó tiếp tục)
+
 # Áp Dụng Tư Duy "Giải Đề HSGQG Vật Lý" Vào IELTS (Mục Tiêu 7.0, Mất Gốc)
 
 > Tài liệu này KHÔNG phải là một bộ "mẹo thi" rời rạc. Nó là một phép **ánh xạ (mapping)** có chủ đích: lấy đúng bộ khung tư duy bạn đã dùng để giải đề Vật Lý (Vấn đề 1 – 2 – 3, Mô hình hóa M=(O,V,L,C,Q,I), Vấn đề Tìm Kiếm, First Principles, Duyệt Công Cụ Có Hệ Thống, Stuck Scenario Protocol) và chạy nó trên 4 kỹ năng IELTS. Nếu bạn thấy đoạn nào quen thuộc đến mức "deja vu" — đúng rồi đấy, đó chính là bản dịch 1-1 từ file gốc của bạn.
