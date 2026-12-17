@@ -29,6 +29,32 @@ Toàn bộ 145 mục bên dưới được dựng từ **9 trục độc lập**
 
 Giờ ta "chiếu" 9 trục này lên từng nhóm chủ điểm bạn liệt kê.
 
+## Bổ sung
+
+Past: Đã
+
+Present: Present
+
+Future: Sẽ
+
+Mối quan hệ giữa Đã-Present-Sẽ;
+
+R: Reference Time là thời điểm quan tâm sự việc, vốn được quyết định bởi Tense (Past, Present, Future) chứ không phải Aspect;
+
+S: Speech time
+
+E: Event time = Khoảng (e_1, e_2)
+
+Simple: E liên quan R, vốn không thể phân tích sâu hơn, có thể hiểu là nói chung chung? Đơn giản hơn.
+
+Continous: e_1 < R < e_2 được hiểu tại thời điểm R, sự việc đang diễn ra và chưa kết thúc
+
+Perfect: E kết thúc trước R tức e_2 < R (không có interval)
+
+Perfect Continous: e_1 < e_2 < R (có interval của e_1, e_2)
+
+
+
 ---
 
 ## PHẦN 1: HỆ THỜI (Present/Past/Future) = Trục 1 (Time) × Trục 2 (Aspect)
