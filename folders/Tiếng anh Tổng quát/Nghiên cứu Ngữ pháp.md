@@ -49,9 +49,15 @@ Simple: E liên quan R, vốn không thể phân tích sâu hơn, có thể hi�
 
 Continous: e_1 < R < e_2 được hiểu tại thời điểm R, sự việc đang diễn ra và chưa kết thúc
 
-Perfect: E kết thúc trước R tức e_2 < R (không có interval)
+Perfect: $e_2 < R$ (sự việc đã đóng trước $R$ — vẫn có interval $[e_1, e_2]$, chỉ là ta nhìn kết quả/trạng thái tại $R$).
 
-Perfect Continous: e_1 < e_2 < R (có interval của e_1, e_2)
+Perfect Continuous: vừa có khoảng kéo dài $[e_1, e_2]$ đứng trước/đến $R$, vừa giữ tính chất nội tại của Continuous (nhấn mạnh quá trình liên tục, độ dài, hoặc sự kéo dài sang tận $R$).
+
+Vậy Perfect Continuous khác Perfect ở đâu trong khung $(S, R, E)$?
+
+Nếu chỉ nhìn bất đẳng thức e_1 < e_2 < R, bạn sẽ thấy nó y hệt Perfect. Để phân biệt, bạn cần thêm 2 lớp thông tin mà bất đẳng thức đơn thuần chưa bắt được nhé.
+
+ex: I have read the book. / I have been reading for 2 hours.
 
 Khung Reichenbach!
 
