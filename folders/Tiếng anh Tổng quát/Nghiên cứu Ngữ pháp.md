@@ -45,7 +45,7 @@ S: Speech time
 
 E: Event time = Khoảng (e_1, e_2)
 
-Simple: E liên quan R, vốn không thể phân tích sâu hơn, có thể hiểu là nói chung chung? Đơn giản hơn.
+Simple: E liên quan R, vốn không thể phân tích sâu hơn, có thể hiểu là nói chung chung? Đơn giản hơn. Simple (Đơn): Nói gọn lỏn một sự thật. Không thèm quan tâm nó kéo dài bao lâu hay đang dở dang thế nào. Tức không thèm phân tích sâu hơn ấy!
 
 Continous: e_1 < R < e_2 được hiểu tại thời điểm R, sự việc đang diễn ra và chưa kết thúc
 
