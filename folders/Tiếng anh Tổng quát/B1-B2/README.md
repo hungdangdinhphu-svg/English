@@ -13,3 +13,10 @@ Từ vựng B1 cambridge: https://www.cambridgeenglish.org/Images/506887-b1-prel
 Quizlet: https://quizlet.com/?utm_source=google&utm_medium=cpc&utm_campaign=pm_mof_us_google_all_all_all_18+_subscribe_nonbrand_pmaxgeneric&utm_adgroup={AdGroupName}&utm_term=&gad_source=1&gad_campaignid=23228873508&gbraid=0AAAAADg4j45rKBp50Of76EZSVHTPm6yK8&gclid=Cj0KCQiA85jZBhCrARIsAE592k9JEuQsq_OFDcH5tw4QXKC08qBn2ljAQ4vr3PF1y29fFPk97XBdmxkaAvbkEALw_wcB
 
 Flashcard....
+
+---
+
+
+6 cấp độ CEFR & quy đổi tham khảo :
+
+A1, A2 -> B1, B2 -> C1, C2
