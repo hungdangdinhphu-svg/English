@@ -53,6 +53,8 @@ Perfect: E kết thúc trước R tức e_2 < R (không có interval)
 
 Perfect Continous: e_1 < e_2 < R (có interval của e_1, e_2)
 
+Khung Reichenbach!
+
 **Tôi thắc mắc, vừa nghĩ ra lun, nếu ta chặt đôi một cái gì đó, nếu vô lý/dãm man -> đếm được; còn nếu hợp lý -> ko đếm được ? Tôi bảo tiếng anh mà, dĩ nhiên chắc vẫn có edge cases, t bảo phổ biến?**
 
 ---
