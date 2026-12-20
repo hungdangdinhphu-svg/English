@@ -19,4 +19,4 @@ Flashcard....
 
 6 cấp độ CEFR & quy đổi tham khảo :
 
-A1, A2 -> B1, B2 -> C1, C2
+A1, A2 (< 3.0 (hoặc 1.0–2.5) đến 3.0–3.5 cho IELTS) -> B1, B2 (IELTS: 4.0–5.0 đến 5.5–6.5) -> C1, C2 (IELTS: 7.0–8.0 đến 8.5–9.0)
