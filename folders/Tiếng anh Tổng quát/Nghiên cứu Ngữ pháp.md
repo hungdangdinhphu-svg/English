@@ -89,6 +89,8 @@ Perfect Continous: e_1 < e_2 < R (có interval của e_1, e_2)
 
 "Ừm, Linh cảm của bạn đúng là rất gần! tương lai thực chất không phải là một "thì" (tense) thuần túy như quá khứ hay hiện tại, mà mang bản chất của tình thái (modality) — tức là sự dự đoán, ý định hoặc khả năng chưa chắc chắn."-M
 
+Nhưng tương lai chưa xảy ra, nên tiếng Anh không có dạng chia động từ riêng cho thì tương lai (như thêm -ed cho quá khứ). Thay vào đó, tiếng Anh bắt buộc dùng động từ khuyết thiếu (Modal Verbs) như will, shall, might, hoặc các cấu trúc diễn tả dự định.
+
 ## PHẦN 2: TƯƠNG LAI (Future) — Trục 1 × Trục 2, nhưng KHÔNG có "thì tương lai" thật
 
 **Gốc:** Tiếng Anh **không có biến tố ngữ pháp riêng cho tương lai** (không giống Present/Past có đuôi -s/-ed). "Tương lai" trong tiếng Anh thực chất luôn mượn một hình thức khác, và lựa chọn hình thức nào phản ánh **mức độ chắc chắn/đã-định-trước** của người nói — đây là Trục 3 (Modality) chen vào Trục 1!
