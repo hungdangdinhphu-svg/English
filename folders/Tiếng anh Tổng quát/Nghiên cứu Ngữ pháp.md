@@ -65,6 +65,32 @@ Khung Reichenbach!
 
 ---
 
+Dưới đây là **dấu hiệu nhận biết phổ biến ở cấp THPT** cho 12 thì động từ tiếng Anh. Lưu ý: dấu hiệu chỉ là “manh mối”, nhiều câu phải dựa vào ngữ cảnh.
+
+| Thì | Dấu hiệu nhận biết phổ biến |
+|---|---|
+| **1. Hiện tại đơn** | always, usually, often, sometimes, never, rarely; every day/week/month; on Mondays; in summer; twice a week; general truths, thói quen, lịch trình: *The train leaves at 7.* |
+| **2. Hiện tại tiếp diễn** | now, right now, at the moment, at present; Look!, Listen!, Be quiet!; this week/month; hành động đang diễn ra ngay lúc nói. |
+| **3. Hiện tại hoàn thành** | already, just, yet, ever, never, so far, recently, lately; since + mốc thời gian; for + khoảng thời gian; this is the first time; before; in the last/past few years; how long…? |
+| **4. Hiện tại hoàn thành tiếp diễn** | since/for + khoảng thời gian; all day/week; for hours; lately; how long…?; nhấn mạnh hành động kéo dài liên tục đến hiện tại, có thể còn tiếp diễn. |
+| **5. Quá khứ đơn** | yesterday, last night/week/year, ago, in 1990, then, just now; when…?; hành động đã kết thúc trong quá khứ, chuỗi hành động. |
+| **6. Quá khứ tiếp diễn** | at + giờ + last night/yesterday; at that moment; while; when + hành động ngắn xen vào; all day yesterday; from…to… + quá khứ. |
+| **7. Quá khứ hoàn thành** | before, after, by the time, by + mốc quá khứ, already; when + hành động quá khứ khác; no sooner…than; hardly…when; hành động xảy ra trước một hành động/mốc khác trong quá khứ. |
+| **8. Quá khứ hoàn thành tiếp diễn** | for/since + khoảng thời gian trước một mốc quá khứ; all day before…; by the time + quá khứ; nhấn mạnh hành động kéo dài liên tục trước một mốc trong quá khứ. |
+| **9. Tương lai đơn** | tomorrow, next week/month/year, soon, in + khoảng thời gian, in the future; I think/probably/perhaps; promise, offer, quyết định ngay lúc nói. |
+| **10. Tương lai tiếp diễn** | at this time tomorrow; at + giờ + future time; this time next week; all day tomorrow; hành động sẽ đang diễn ra tại một thời điểm trong tương lai. |
+| **11. Tương lai hoàn thành** | by + mốc tương lai; by the time; before + mốc tương lai; by then; hành động sẽ hoàn tất trước một thời điểm trong tương lai. |
+| **12. Tương lai hoàn thành tiếp diễn** | by + mốc tương lai + for + khoảng thời gian; by the time + hiện tại đơn + for + khoảng thời gian; nhấn mạnh hành động sẽ kéo dài liên tục đến một mốc trong tương lai. Ít gặp hơn các thì còn lại. |
+
+**Mẹo phân biệt nhanh hay gặp trong đề THPT:**  
+- *since/for* → thường là **HTHT** hoặc **HTHTTD**; nếu nhấn mạnh kéo dài liên tục → **HTHTTD**.  
+- *when/while* → thường liên quan **QKĐ – QKTD**.  
+- *by the time/by + mốc* → thường là **QKHT** hoặc **TLHT**.  
+- *at this time tomorrow* → **TLTD**.  
+- *already/just/yet* → **HTHT**; *before/by the time* trong quá khứ → **QKHT**.
+
+---
+
 ## PHẦN 1: HỆ THỜI (Present/Past/Future) = Trục 1 (Time) × Trục 2 (Aspect)
 
 **Gốc duy nhất cần nhớ: Thời (Time) và Khía cạnh (Aspect) là 2 trục ĐỘC LẬP, nhân với nhau.** Không có "12 thì" rời rạc — chỉ có 3 giá trị Time × 4 giá trị Aspect = 12 ô trong một bảng duy nhất. Nghĩa của Aspect **không đổi** dù Time là gì:
