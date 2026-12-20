@@ -61,7 +61,7 @@ ex: I have read the book (Tôi đã đọc sách.). / I have been reading for 2 
 
 Khung Reichenbach!
 
-**Tôi thắc mắc, vừa nghĩ ra lun, nếu ta chặt đôi một cái gì đó, nếu vô lý/dãm man -> đếm được; còn nếu hợp lý -> ko đếm được ? Tôi bảo tiếng anh mà, dĩ nhiên chắc vẫn có edge cases, t bảo phổ biến?**
+**Tôi thắc mắc, vừa nghĩ ra lun, nếu ta chặt đôi một cái gì đó, nếu vô lý/dãm man -> đếm được; còn nếu hợp lý -> (uncountable) ko đếm được ? Tôi bảo tiếng anh mà, dĩ nhiên chắc vẫn có edge cases, t bảo phổ biến?**
 
 ---
 
