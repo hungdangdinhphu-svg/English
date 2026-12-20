@@ -57,7 +57,7 @@ Vậy Perfect Continuous khác Perfect ở đâu trong khung $(S, R, E)$?
 
 Nếu chỉ nhìn bất đẳng thức e_1 < e_2 < R, bạn sẽ thấy nó y hệt Perfect. Để phân biệt, bạn cần thêm 2 lớp thông tin mà bất đẳng thức đơn thuần chưa bắt được nhé.
 
-ex: I have read the book. / I have been reading for 2 hours.
+ex: I have read the book (Tôi đã đọc sách.). / I have been reading for 2 hours (Tôi đã đọc sách liên tục trong 2 tiếng rồi.).
 
 Khung Reichenbach!
 
