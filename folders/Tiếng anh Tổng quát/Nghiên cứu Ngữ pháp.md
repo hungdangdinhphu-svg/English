@@ -85,6 +85,10 @@ Perfect Continous: e_1 < e_2 < R (có interval của e_1, e_2)
 
 ---
 
+"Quá khứ/Tương lai không đơn giản như Hiện tại, trong khi ta có thể thoải mái nói chuyện làm việc/hành động ở hiện tại, thì khi sang tương lai/quá khứ, tôi thấy nó không thể đơn giản như vậy nữa, vì nếu coi thời điểm việc xảy ra = tương lai nghe cực vô lý, vì chắc gì nó đã như vậy, kiểu nó giống "sẽ làm" (will) hơn, và quá khứ thì là "đã"? Tôi linh cảm mơ hồ vậy thôi, ko bt tiếng anh như nào."-Hưng
+
+"Ừm, Linh cảm của bạn đúng là rất gần! tương lai thực chất không phải là một "thì" (tense) thuần túy như quá khứ hay hiện tại, mà mang bản chất của tình thái (modality) — tức là sự dự đoán, ý định hoặc khả năng chưa chắc chắn."-M
+
 ## PHẦN 2: TƯƠNG LAI (Future) — Trục 1 × Trục 2, nhưng KHÔNG có "thì tương lai" thật
 
 **Gốc:** Tiếng Anh **không có biến tố ngữ pháp riêng cho tương lai** (không giống Present/Past có đuôi -s/-ed). "Tương lai" trong tiếng Anh thực chất luôn mượn một hình thức khác, và lựa chọn hình thức nào phản ánh **mức độ chắc chắn/đã-định-trước** của người nói — đây là Trục 3 (Modality) chen vào Trục 1!
